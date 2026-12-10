@@ -18,7 +18,3 @@ Built from a human product vision with AI-assisted development (Claude Code).
 - **Modeling:** scikit-learn, LightGBM, XGBoost, CatBoost, hyperparameter search
 - **Operations:** model registry, batch and scheduled inference, drift monitoring, retraining rules
 - **Development:** AI-assisted with Claude Code
-
-## Dataset
-
-Loan default dataset (`loan_applications.csv`). *TODO: add the dataset author, year, title and URL.*

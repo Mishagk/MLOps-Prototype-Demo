@@ -1,0 +1,1 @@
+{"ok":true,"data_version":"v1.r2","rows":{"train":3000,"valid":1000,"test":1000},"balance":{"train":{"0":2167,"1":833},"valid":{"0":723,"1":277},"test":{"0":722,"1":278}}}

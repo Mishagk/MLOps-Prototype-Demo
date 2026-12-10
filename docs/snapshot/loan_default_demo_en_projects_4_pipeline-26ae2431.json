@@ -1,0 +1,1 @@
+{"schedules":[],"waiting":{"score":[],"labels":[]},"key":"application_id","target":"defaulted","inputs":["income","loan_amount","term_months","employment_years","credit_score","purpose","home_ownership","debt_to_income","log_income","income_missing"]}
